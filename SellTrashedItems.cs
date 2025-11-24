@@ -94,7 +94,7 @@ namespace SellTrashedItems
                 return;
             }
 
-            if (!tooltips.Exists(x => x.Name == "Trash Price") && item.value > 0)
+            if (!tooltips.Exists(x => x.Name == "Price") && item.value > 0)
             {
                 int[] value = Utils.CoinsSplit((int)(item.value * item.stack / 5f * SellTrashedItems.priceMult));
 

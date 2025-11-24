@@ -1,0 +1,3 @@
+displayName = Trash To Treasure (Autosell Trashed Items)
+author = JustImpaxim
+version = 1.0

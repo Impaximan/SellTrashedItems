@@ -1,0 +1,16 @@
+Configs: {
+	Config: {
+		showPriceInTooltip: {
+			Label: Display price at all times
+			Tooltip: If set to true, you will always be able to see the sell price of items
+		}
+
+		Headers.ConfigHeader: Config
+		DisplayName: Config
+
+		priceMultiplier: {
+			Label: Value multiplier
+			Tooltip: A multiplier to the sell value of items sold via the trash. Allows you to make trash-selling less valuable than selling items at an NPC shop.
+		}
+	}
+}

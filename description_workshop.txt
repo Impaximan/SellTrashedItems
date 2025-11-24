@@ -1,0 +1,3 @@
+[h1]Trash to Treasure[/h1]
+Causes items placed in your trash slot to give you however much money they're worth, as though you had sold them. Removing them from the trash slot will cost however much money you gained, preventing exploitation.
+You can configure how much money you gain from selling via the trash slot, allowing you to balance the mod if you so choose.
